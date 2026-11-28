@@ -1,6 +1,0 @@
-{
-  "name": "FF TOUR BD",
-  "description": "Mobile-first Free Fire esports tournament platform with Solo & Duo BR matches, room access, wallet management, and admin controls.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
